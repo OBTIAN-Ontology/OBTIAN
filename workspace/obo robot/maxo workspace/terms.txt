@@ -1,0 +1,3 @@
+http://purl.obolibrary.org/obo/MAXO_0000002
+http://purl.obolibrary.org/obo/MAXO_0000010
+http://purl.obolibrary.org/obo/MAXO_0000003

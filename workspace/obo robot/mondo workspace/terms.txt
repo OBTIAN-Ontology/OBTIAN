@@ -1,0 +1,13 @@
+http://purl.obolibrary.org/obo/MONDO_0002025
+http://purl.obolibrary.org/obo/MONDO_0005618
+http://purl.obolibrary.org/obo/MONDO_0002039
+http://purl.obolibrary.org/obo/MONDO_0700092
+http://purl.obolibrary.org/obo/MONDO_0005090
+http://purl.obolibrary.org/obo/MONDO_0004985
+http://purl.obolibrary.org/obo/MONDO_0002050
+http://purl.obolibrary.org/obo/MONDO_0005618
+http://purl.obolibrary.org/obo/MONDO_0005084
+http://purl.obolibrary.org/obo/MONDO_0001160
+http://purl.obolibrary.org/obo/MONDO_0001830
+http://purl.obolibrary.org/obo/MONDO_0001162
+http://purl.obolibrary.org/obo/MONDO_0002028
