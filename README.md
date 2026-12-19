@@ -1,4 +1,4 @@
-# Ontology for clinical therapy information and notes
+# Ontology for behavioral therapy information and notes
 
 ## Creators
 * Vivian Ha (Rice University)
