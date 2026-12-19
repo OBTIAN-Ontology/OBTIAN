@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="Imports Wizard Entry" name="http://addictovocab.org/addicto.owl/2026-10-08" uri="extracts/addicto_extract.owl"/>
+    <uri id="Imports Wizard Entry" name="http://purl.obolibrary.org/obo/maxo/releases/2026-01-15/maxo.owl" uri="extracts/maxo_extract.owl"/>
+    <uri id="Imports Wizard Entry" name="http://purl.obolibrary.org/obo/mondo/releases/2026-12-01/mondo.owl" uri="extracts/mondo_extract.owl"/>
+    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public" xml:base="">
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://addictovocab.org/addicto.owl" uri="extracts/addicto_extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://humanbehaviourchange.org/ontology/bcio.owl" uri="extracts/bcio_extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAIN/external/OAE_import.owl" uri="extracts/oae-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAIN/external/OMRSE_import.owl" uri="extracts/omrse-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/EFO_import.owl" uri="extracts/efo-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/GO_import.owl" uri="extracts/go-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/IAO_import.owl" uri="extracts/iao-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/MFOEM_import.owl" uri="extracts/mfoem-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/MFOMD_import.owl" uri="extracts/mfomd-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/MF_import.owl" uri="extracts/mf_extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/NBO_import.owl" uri="extracts/nbo-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/OBIB_import.owl" uri="extracts/obib-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/OCCO_import.owl" uri="extracts/occo-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/OGMS_import.owl" uri="extracts/ogms-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/OOSTT_import.owl" uri="extracts/oostt-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/OCTIAN/external/OPMI_import.owl" uri="extracts/opmi-extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/maxo.owl" uri="extracts/maxo_extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://purl.obolibrary.org/obo/mondo.owl" uri="extracts/mondo_extract.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="http://www.semanticweb.org/mac/ontologies/2026/11/untitled-ontology-547/" uri="obtian_imports.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1797715845143" name="https://github.com/ontodev/robot/examples/merged.owl" uri="octian_imports.owl"/>
+    </group>
+</catalog>
