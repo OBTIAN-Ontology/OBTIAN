@@ -1,12 +1,34 @@
 <?xml version="1.0"?>
 <rdf:RDF xmlns="http://www.semanticweb.org/mac/ontologies/2026/11/untitled-ontology-544/"
      xml:base="http://www.semanticweb.org/mac/ontologies/2026/11/untitled-ontology-544/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:efo="http://www.ebi.ac.uk/efo/"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:sdg="http://purl.unep.org/sdg/"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
-    <owl:Ontology rdf:about="https://purl.org/obtian/obtian-base.owl"/>
+     xmlns:core="http://purl.obolibrary.org/obo/core#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:mondo="http://purl.obolibrary.org/obo/mondo#"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:prefix="http://www.geneontology.org/formats/oboInOwl#@prefix%20"
+     xmlns:schema="https://schema.org/"
+     xmlns:uberon="http://purl.obolibrary.org/obo/uberon#"
+     xmlns:prefix1="http://www.geneontology.org/formats/oboInOwl#@prefix "
+     xmlns:protege="http://protege.stanford.edu/plugins/owl/protege#"
+     xmlns:Property="https://www.wikidata.org/wiki/Property:"
+     xmlns:metadata="http://data.bioontology.org/metadata/"
+     xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
+     xmlns:ncbitaxon="http://purl.obolibrary.org/obo/ncbitaxon#"
+     xmlns:ace_lexicon="http://attempto.ifi.uzh.ch/ace_lexicon#"
+     xmlns:owlready_ontology="http://www.lesfleursdunormal.fr/static/_downloads/owlready_ontology.owl#">
+    <owl:Ontology rdf:about="https://purl.org/obtian/obtian-base.owl">
+        <owl:imports rdf:resource="http://purl.obolibrary.org/obo/maxo/releases/2026-01-15/maxo.owl"/>
+    </owl:Ontology>
 </rdf:RDF>
 
 
