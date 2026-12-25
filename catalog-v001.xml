@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="Imports Wizard Entry" name="https://purl.org/OBTIAN/2026-01-15/obtian_imports.owl" uri="https://raw.githubusercontent.com/OBTIAN-Ontology/OBTIAN/refs/heads/main/imports/obtian_imports.owl"/>
     <uri id="Imports Wizard Entry" name="https://purl.org/OBTIAN/relation_imports.owl" uri="https://raw.githubusercontent.com/OBTIAN-Ontology/OBTIAN/refs/heads/main/imports/relation_imports.owl"/>
     <uri id="Imports Wizard Entry" name="http://purl.obolibrary.org/obo/maxo/releases/2026-01-15/maxo.owl" uri="https://raw.githubusercontent.com/OBTIAN-Ontology/OBTIAN/refs/heads/main/imports/obtian_imports.owl"/>
     <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public" xml:base="">

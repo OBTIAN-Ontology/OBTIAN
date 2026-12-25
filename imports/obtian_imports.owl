@@ -15,10 +15,8 @@
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:mondo="http://purl.obolibrary.org/obo/mondo#"
      xmlns:terms="http://purl.org/dc/terms/"
-     xmlns:prefix="http://www.geneontology.org/formats/oboInOwl#@prefix "
      xmlns:schema="https://schema.org/"
      xmlns:uberon="http://purl.obolibrary.org/obo/uberon#"
-     xmlns:prefix1="http://www.geneontology.org/formats/oboInOwl#@prefix%20"
      xmlns:protege="http://protege.stanford.edu/plugins/owl/protege#"
      xmlns:Property="https://www.wikidata.org/wiki/Property:"
      xmlns:metadata="http://data.bioontology.org/metadata/"
@@ -27,22 +25,8 @@
      xmlns:ace_lexicon="http://attempto.ifi.uzh.ch/ace_lexicon#"
      xmlns:owlready_ontology="http://www.lesfleursdunormal.fr/static/_downloads/owlready_ontology.owl#">
     <owl:Ontology rdf:about="https://purl.org/OBTIAN/obtian_imports.owl">
-        <owl:versionIRI rdf:resource="https://purl.org/OBTIAN/2026-01-15/obtian_imports.owl"/>
-        <obo:IAO_0000700 rdf:resource="http://purl.obolibrary.org/obo/MAXO_0000001"/>
-        <dc:creator>Leigh Carmody</dc:creator>
-        <dc:creator>Peter Robinson</dc:creator>
-        <dc:description>An ontology to represent medically relevant actions, procedures, therapies, interventions, and recommendations.</dc:description>
-        <dc:title>Medical Action Ontology</dc:title>
-        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-        <oboInOwl:obtian>annotated.owl</oboInOwl:obtian>
-        <oboInOwl:rdf>type owl:Ontology ;</oboInOwl:rdf>
-        <oboInOwl:rdfs>comment &quot;Comment from annotations.ttl file.&quot; ;</oboInOwl:rdfs>
-        <prefix:obtian>&lt;https://purl.org/OBTIAN/obtian.owl#&gt; .</prefix:obtian>
-        <prefix:owl>&lt;http://www.w3.org/2002/07/owl#&gt; .</prefix:owl>
-        <prefix:rdf>&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .</prefix:rdf>
-        <prefix:rdfs>&lt;http://www.w3.org/2000/01/rdf-schema#&gt; .</prefix:rdfs>
-        <rdf:label>OBTIAN</rdf:label>
-        <owl:versionInfo>2026-01-15</owl:versionInfo>
+        <rdfs:comment>imports for OBTIAN</rdfs:comment>
+        <rdfs:label>OBTIAN Imports</rdfs:label>
     </owl:Ontology>
     
 
@@ -1486,24 +1470,6 @@ This annotation property may be replaced with an annotation property from an ext
     
 
 
-    <!-- http://www.geneontology.org/formats/oboInOwl#obtian -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#obtian"/>
-    
-
-
-    <!-- http://www.geneontology.org/formats/oboInOwl#rdf -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#rdf"/>
-    
-
-
-    <!-- http://www.geneontology.org/formats/oboInOwl#rdfs -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#rdfs"/>
-    
-
-
     <!-- http://www.geneontology.org/formats/oboInOwl#shorthand -->
 
     <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#shorthand">
@@ -1530,63 +1496,9 @@ This annotation property may be replaced with an annotation property from an ext
     
 
 
-    <!-- http://www.geneontology.org/formats/oboInOwl#@prefix obtian -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#@prefix obtian"/>
-    
-
-
-    <!-- http://www.geneontology.org/formats/oboInOwl#@prefix owl -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#@prefix owl"/>
-    
-
-
-    <!-- http://www.geneontology.org/formats/oboInOwl#@prefix rdf -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#@prefix rdf"/>
-    
-
-
-    <!-- http://www.geneontology.org/formats/oboInOwl#@prefix rdfs -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#@prefix rdfs"/>
-    
-
-
-    <!-- http://www.geneontology.org/formats/oboInOwl#@prefix%20obtian -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#@prefix%20obtian"/>
-    
-
-
-    <!-- http://www.geneontology.org/formats/oboInOwl#@prefix%20owl -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#@prefix%20owl"/>
-    
-
-
-    <!-- http://www.geneontology.org/formats/oboInOwl#@prefix%20rdf -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#@prefix%20rdf"/>
-    
-
-
-    <!-- http://www.geneontology.org/formats/oboInOwl#@prefix%20rdfs -->
-
-    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#@prefix%20rdfs"/>
-    
-
-
     <!-- http://www.lesfleursdunormal.fr/static/_downloads/owlready_ontology.owl#python_name -->
 
     <owl:AnnotationProperty rdf:about="http://www.lesfleursdunormal.fr/static/_downloads/owlready_ontology.owl#python_name"/>
-    
-
-
-    <!-- http://www.w3.org/1999/02/22-rdf-syntax-ns#label -->
-
-    <owl:AnnotationProperty rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#label"/>
     
 
 
@@ -33097,5 +33009,5 @@ License. </dc:rights>
 
 
 
-<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.25) https://github.com/owlcs/owlapi -->
 
