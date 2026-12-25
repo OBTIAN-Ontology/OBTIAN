@@ -55,8 +55,8 @@
     <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000001 -->
 
     <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000001">
-        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000000"/>
-        <rdfs:label xml:lang="en">Therapy Session</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MAXO_0001298"/>
+        <rdfs:label xml:lang="en">therapy session</rdfs:label>
     </owl:Class>
     
 
@@ -64,8 +64,8 @@
     <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000002 -->
 
     <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000002">
-        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000000"/>
-        <rdfs:label xml:lang="en">Clincal Therapy Note</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:label xml:lang="en">clincal therapy note</rdfs:label>
     </owl:Class>
     
 
@@ -1182,6 +1182,66 @@
     <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000126">
         <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000122"/>
         <rdfs:label xml:lang="en">re-experiencing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000127 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000127">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0020000"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000219"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/OAE_0001817"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">patient identifier</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000128 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000128">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+        <rdfs:label xml:lang="en">family therapy session</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000129 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000129">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+        <rdfs:label xml:lang="en">individual therapy session</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000130 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000130">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+        <rdfs:label xml:lang="en">group therapy session</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000131 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000131">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+        <rdfs:label xml:lang="en">case management therapy session</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000132 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000132">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0020000"/>
+        <rdfs:label xml:lang="en">cognitive behavioral therapy session number</rdfs:label>
     </owl:Class>
 </rdf:RDF>
 
