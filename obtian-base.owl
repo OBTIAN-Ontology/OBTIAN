@@ -67,6 +67,1122 @@
         <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000000"/>
         <rdfs:label xml:lang="en">Clincal Therapy Note</rdfs:label>
     </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000003 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000003">
+        <rdfs:subClassOf rdf:resource="http://addictovocab.org/ADDICTO_0001261"/>
+        <rdfs:label xml:lang="en">well-groomed</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000004 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000004">
+        <rdfs:subClassOf rdf:resource="http://addictovocab.org/ADDICTO_0001261"/>
+        <rdfs:label xml:lang="en">disheveled</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000005 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000005">
+        <rdfs:subClassOf rdf:resource="http://addictovocab.org/ADDICTO_0001261"/>
+        <rdfs:label xml:lang="en">unkempt</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000006 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000006">
+        <rdfs:subClassOf rdf:resource="http://addictovocab.org/ADDICTO_0001261"/>
+        <rdfs:label xml:lang="en">slumped</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000007 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000007">
+        <rdfs:subClassOf rdf:resource="http://humanbehaviourchange.org/ontology/BCIO_036000"/>
+        <rdfs:label xml:lang="en">eye contact</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000008 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000008">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000007"/>
+        <rdfs:label xml:lang="en">average eye contact</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000009 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000009">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000007"/>
+        <rdfs:label xml:lang="en">avoidant eye contact</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000010 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000010">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000007"/>
+        <rdfs:label xml:lang="en">intense eye contact</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000011 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000011">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000007"/>
+        <rdfs:label xml:lang="en">intermittent eye contact</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000012 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000012">
+        <rdfs:subClassOf rdf:resource="http://humanbehaviourchange.org/ontology/BCIO_036000"/>
+        <rdfs:label xml:lang="en">psychomotor activity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000013 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000013">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000012"/>
+        <rdfs:label xml:lang="en">agitation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000014 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000014">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000012"/>
+        <rdfs:label xml:lang="en">catatonia</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000015 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000015">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000012"/>
+        <rdfs:label xml:lang="en">impulsivity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000016 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000016">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000012"/>
+        <rdfs:label xml:lang="en">retardation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000017 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000017">
+        <rdfs:subClassOf rdf:resource="http://humanbehaviourchange.org/ontology/BCIO_036000"/>
+        <rdfs:label xml:lang="en">movement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000018 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000018">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000017"/>
+        <rdfs:label xml:lang="en">accelerated</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000019 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000019">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000017"/>
+        <rdfs:label xml:lang="en">slowed</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000020 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000020">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000017"/>
+        <rdfs:label xml:lang="en">impulsive</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000021 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000021">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000017"/>
+        <rdfs:label xml:lang="en">agitated</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000022 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000022">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000017"/>
+        <rdfs:label xml:lang="en">tremor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000023 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000023">
+        <rdfs:subClassOf rdf:resource="http://humanbehaviourchange.org/ontology/BCIO_036000"/>
+        <rdfs:label xml:lang="en">attitude</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000024 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000024">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000023"/>
+        <rdfs:label xml:lang="en">cooperative</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000025 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000025">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000023"/>
+        <rdfs:label xml:lang="en">hostile</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000026 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000026">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000023"/>
+        <rdfs:label xml:lang="en">open</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000027 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000027">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000023"/>
+        <rdfs:label xml:lang="en">secretive</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000028 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000028">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000023"/>
+        <rdfs:label xml:lang="en">evasive</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000029 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000029">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000023"/>
+        <rdfs:label xml:lang="en">suspicious</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000030 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000030">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000023"/>
+        <rdfs:label xml:lang="en">apathetic</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000031 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000031">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000023"/>
+        <rdfs:label xml:lang="en">defensive</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000032 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000032">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MFOEM_000006"/>
+        <rdfs:label xml:lang="en">mood</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000033 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000033">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000032"/>
+        <rdfs:label xml:lang="en">euthymic</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000034 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000034">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000032"/>
+        <rdfs:label xml:lang="en">anxious</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000035 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000035">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000032"/>
+        <rdfs:label xml:lang="en">depressed</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000036 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000036">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000032"/>
+        <rdfs:label xml:lang="en">angry</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000037 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000037">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000032"/>
+        <rdfs:label xml:lang="en">euphoric</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000038 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000038">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000032"/>
+        <rdfs:label xml:lang="en">irritable</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000039 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000039">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MAXO_0000010"/>
+        <rdfs:label xml:lang="en">cognitive behavioral therapy activity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000040 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000040">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">psychoeducation-cognitive mdoel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000041 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000041">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">psychoeducation-mental health condition</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000042 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000042">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">goal setting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000043 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000043">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">eliciting/modifying automatic thoughts</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000044 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000044">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">thoughts/feelings/bheaviors triangle (Flipping the Triangle)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000045 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000045">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">values clarification (Bulls Eye)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000046 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000046">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">behavioral activation (Activity Scheduling)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000047 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000047">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">cognitive restructuring/thought disortations</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000048 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000048">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">identifying pros/cons</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000049 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000049">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">cost benefit analysis</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000050 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000050">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">circle of support</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000051 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000051">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">functional analysis (substance use)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000052 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000052">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">mood or tramua timeline</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000053 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000053">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">in vivo exposure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000054 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000054">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">doubt labels</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000055 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000055">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">grounding</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000056 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000056">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">identifying/modifying core beliefs</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000057 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000057">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">What&apos;s the Best/Worst/Likely to Happen</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000058 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000058">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">behavioral experiment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000059 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000059">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">identifying under/overdeveloped coping strategies</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000060 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000060">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">stress vulnerability model (What Fills Water Bucket)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000061 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000061">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">anger iceberg</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000062 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000062">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">anger buttons</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000063 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000063">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">anger thermometer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000064 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000064">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">coping skills</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000065 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000065">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">evaluate your worries</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000066 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000066">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">reframe the expectation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000067 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000067">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">key words to attend to</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000068 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000068">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">build a confident belief</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000069 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000069">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">Dear Man</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000070 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000070">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">DBT House</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000071 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000071">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000039"/>
+        <rdfs:label xml:lang="en">Drop the Anchor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000072 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000072">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MFOEM_000195"/>
+        <rdfs:label xml:lang="en">affect</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000073 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000073">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000072"/>
+        <rdfs:label xml:lang="en">congruent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000074 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000074">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000072"/>
+        <rdfs:label xml:lang="en">incongruent</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000075 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000075">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000072"/>
+        <rdfs:label xml:lang="en">flat</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000076 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000076">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000072"/>
+        <rdfs:label xml:lang="en">blunted</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000077 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000077">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000072"/>
+        <rdfs:label xml:lang="en">labile</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000078 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000078">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000072"/>
+        <rdfs:label xml:lang="en">constricted</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000079 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000079">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000072"/>
+        <rdfs:label xml:lang="en">full</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000080 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000080">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000072"/>
+        <rdfs:label xml:lang="en">anhedonia</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000081 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000081">
+        <rdfs:subClassOf rdf:resource="http://humanbehaviourchange.org/ontology/BCIO_036034"/>
+        <rdfs:label xml:lang="en">speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000082 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000082">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">clear speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000083 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000083">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">slurred speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000084 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000084">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">overproductive speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000085 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000085">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">spontaneous speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000086 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000086">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">expansive speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000087 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000087">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">paucity speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000088 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000088">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">poverty speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000089 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000089">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">hestiant speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000090 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000090">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">aphasic speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000091 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000091">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">fast speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000092 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000092">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">slow speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000093 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000093">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">normal speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000094 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000094">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000081"/>
+        <rdfs:label xml:lang="en">pressured speech</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000095 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000095">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000020"/>
+        <rdfs:label xml:lang="en">observed thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000096 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000096">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">logical thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000097 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000097">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">cirucmstantial thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000098 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000098">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">tangential thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000099 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000099">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">loose association thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000100 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000100">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">evasive thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000101 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000101">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">racing thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000102 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000102">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">blocked thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000103 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000103">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">incoherent thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000104 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000104">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">goal-directed thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000105 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000105">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">flight of ideas thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000106 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000106">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">poverty of content thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000107 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000107">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000095"/>
+        <rdfs:label xml:lang="en">preservation thought process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000108 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000108">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000033"/>
+        <rdfs:label xml:lang="en">thought content</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000109 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000109">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000108"/>
+        <rdfs:label xml:lang="en">depressive thought</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000110 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000110">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000108"/>
+        <rdfs:label xml:lang="en">grandiose thought</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000111 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000111">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000108"/>
+        <rdfs:label xml:lang="en">rumination thought</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000112 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000112">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000108"/>
+        <rdfs:label xml:lang="en">paranoia thought</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000113 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000113">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000108"/>
+        <rdfs:label xml:lang="en">obsession thought</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000114 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000114">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MFOMD_0000101"/>
+        <rdfs:label xml:lang="en">observed delusion</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000115 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000115">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000114"/>
+        <rdfs:label xml:lang="en">persecution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000116 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000116">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000114"/>
+        <rdfs:label xml:lang="en">reference</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000117 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000117">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000114"/>
+        <rdfs:label xml:lang="en">somatic</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000118 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000118">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000114"/>
+        <rdfs:label xml:lang="en">grandiosity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000119 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000119">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000114"/>
+        <rdfs:label xml:lang="en">thought insertion</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000120 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000120">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000114"/>
+        <rdfs:label xml:lang="en">thought broadcasting</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000121 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000121">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000114"/>
+        <rdfs:label xml:lang="en">religious</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000122 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000122">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0007600"/>
+        <rdfs:label xml:lang="en">observed perception</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000123 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000123">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000122"/>
+        <rdfs:label xml:lang="en">illusion</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000124 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000124">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000122"/>
+        <rdfs:label xml:lang="en">depersonalization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000125 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000125">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000122"/>
+        <rdfs:label xml:lang="en">derealization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000126 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000126">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000122"/>
+        <rdfs:label xml:lang="en">re-experiencing</rdfs:label>
+    </owl:Class>
 </rdf:RDF>
 
 
