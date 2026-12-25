@@ -1309,6 +1309,36 @@
         </rdfs:subClassOf>
         <rdfs:label xml:lang="en">therapist&apos;s given name</rdfs:label>
     </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000137 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000137">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OAE_0001817"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000056"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">cogntive behavior therapy patient</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000138 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000138">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OCCO_29112000"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000056"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">cogntive behavioral therapist</rdfs:label>
+    </owl:Class>
 </rdf:RDF>
 
 
