@@ -29,6 +29,43 @@
     <owl:Ontology rdf:about="https://purl.org/obtian/obtian-base.owl">
         <owl:imports rdf:resource="http://purl.obolibrary.org/obo/maxo/releases/2026-01-15/maxo.owl"/>
     </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000000 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000000">
+        <rdfs:label xml:lang="en">OBTIAN</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000001 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000001">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000000"/>
+        <rdfs:label xml:lang="en">Therapy Session</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000002 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000002">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000000"/>
+        <rdfs:label xml:lang="en">Clincal Therapy Note</rdfs:label>
+    </owl:Class>
 </rdf:RDF>
 
 
