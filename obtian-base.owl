@@ -28,6 +28,7 @@
      xmlns:owlready_ontology="http://www.lesfleursdunormal.fr/static/_downloads/owlready_ontology.owl#">
     <owl:Ontology rdf:about="https://purl.org/obtian/obtian-base.owl">
         <owl:imports rdf:resource="http://purl.obolibrary.org/obo/maxo/releases/2026-01-15/maxo.owl"/>
+        <owl:imports rdf:resource="https://purl.org/OBTIAN/relation_imports.owl"/>
     </owl:Ontology>
     
 
