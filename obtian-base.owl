@@ -44,6 +44,32 @@
     
 
 
+    <!-- http://www.ebi.ac.uk/efo/EFO_0004320 -->
+
+    <rdf:Description rdf:about="http://www.ebi.ac.uk/efo/EFO_0004320">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002334"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000147"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </rdf:Description>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0006344 -->
+
+    <rdf:Description rdf:about="http://www.ebi.ac.uk/efo/EFO_0006344">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002334"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000148"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </rdf:Description>
+    
+
+
     <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000000 -->
 
     <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000000">
@@ -1363,6 +1389,18 @@
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MAXO_0000003"/>
         <rdfs:subClassOf>
             <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000235"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000155"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000235"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000156"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002018"/>
                 <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
             </owl:Restriction>
@@ -1474,6 +1512,18 @@
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000073"/>
         <rdfs:subClassOf>
             <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000235"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000235"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000165"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000312"/>
                 <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
             </owl:Restriction>
@@ -1513,7 +1563,8 @@
     <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000146 -->
 
     <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000146">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MAXO_0000003"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000035"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MAXO_0000002"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002018"/>
@@ -1528,7 +1579,14 @@
     <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000147 -->
 
     <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000147">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/COB_0000035"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MAXO_0000003"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000299"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000157"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label xml:lang="en">risk and safety assessment for behavorial therapy</rdfs:label>
     </owl:Class>
     
@@ -1545,6 +1603,344 @@
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:label xml:lang="en">medication assessment for behavorial therapy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000149 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000149">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000146"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000299"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000150"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000299"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000154"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">bridging</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000150 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000150">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000104"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000151"/>
+                            <rdf:Description rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000152"/>
+                            <rdf:Description rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000153"/>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">therapy agenda item</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000151 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000151">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000007"/>
+        <rdfs:label xml:lang="en">homework</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000152 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000152">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000005"/>
+        <rdfs:label xml:lang="en">key thoughts and behavior</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000153 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000153">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000005"/>
+        <rdfs:label xml:lang="en">skills to change or build</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000154 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000154">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MF_0000031"/>
+        <rdfs:label xml:lang="en">session goal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000155 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000155">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000123"/>
+        <rdfs:label xml:lang="en">PHQ-9 score</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000156 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000156">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OGMS_0000123"/>
+        <rdfs:label xml:lang="en">GAD-7 score</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000157 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000157">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000104"/>
+        <rdfs:label xml:lang="en">safety plan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000158 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000158">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000104"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000312"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">follow up plan</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000160 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000160">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000002"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000312"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">CBT session summary</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000161 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000161">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000002"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000312"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">clinical impression of session</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000162 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000162">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000002"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000312"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">clinical impression of patient presentation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000163 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000163">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000104"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000312"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">work for future direction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000164 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000164">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0020020"/>
+        <rdfs:label xml:lang="en">ICD-10-CM Code</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000165 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000165">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0020020"/>
+        <rdfs:label xml:lang="en">DSM-V-TR</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000166 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000166">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F01-F09 Mental disorders due to known physiological conditions</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000167 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000167">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F10-F19 Mental and behavioral disorders due to psychoactive substance use</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000168 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000168">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F20-F29 Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000169 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000169">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F30-F39 Mood [affective] disorders</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000170 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000170">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F40-F48 Anxiety, dissociative, stress-related, somatoform, and other nonpsychotic mental disorders</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000171 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000171">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F50-F59 Behavioral syndromes associated with physiological disturbances and physical factors</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000172 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000172">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F60-F69 Disorders of adult personality and behavior</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000173 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000173">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F70-F79 Intellectual disabilities</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000174 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000174">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F80-F89 Pervasive and specific developmental disorders</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000175 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000175">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F90-F98 Behavioral and emotional disorders with onset usually occurring in childhood and adolescence</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000176 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000176">
+        <rdfs:subClassOf rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000164"/>
+        <rdfs:label xml:lang="en">F99 Unspecified mental disorder</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://purl.org/obtian/obtain.owl#OBTIAN_00000177 -->
+
+    <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000177">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OPMI_0000602"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000137"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000295"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">presenting problem</rdfs:label>
     </owl:Class>
 </rdf:RDF>
 
