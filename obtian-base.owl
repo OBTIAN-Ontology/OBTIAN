@@ -1288,6 +1288,12 @@
 
     <owl:Class rdf:about="https://purl.org/obtian/obtain.owl#OBTIAN_00000132">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0020000"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000219"/>
+                <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:label xml:lang="en">cognitive behavioral therapy session number</rdfs:label>
     </owl:Class>
     
@@ -1501,7 +1507,7 @@
                 <owl:someValuesFrom rdf:resource="https://purl.org/obtian/obtain.owl#OBTIAN_00000140"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:label xml:lang="en">clincially-observed personal behavior</rdfs:label>
+        <rdfs:label xml:lang="en">clincially-observed patient information</rdfs:label>
     </owl:Class>
     
 
